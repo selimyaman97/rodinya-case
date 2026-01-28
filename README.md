@@ -1,0 +1,17 @@
+##### .env Template:
+```
+MONGO_URI=mongodb+srv://<user>:<pass>@<cluster>/<db>
+
+JWT_ACCESS_SECRET=
+JWT_REFRESH_SECRET=
+
+UPLOAD_DIR=./uploads
+MAX_FILE_SIZE=5242880
+
+PORT=3000
+```
+
+##### To start for work:
+```
+yarn start:dev
+```

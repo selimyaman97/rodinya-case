@@ -1,0 +1,16 @@
+# History
+/.history
+
+# Release Directories
+/dist
+
+.DS_Store
+
+# Node Modules
+/node_modules
+
+# Lock Files
+*.lock
+
+# Uploads
+/uploads
